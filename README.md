@@ -1,97 +1,100 @@
-# Hi, I'm Swapnil Pawar 👋
-
-**Cloud & DevOps Trainee | Microsoft Azure | Docker | CI/CD | Python**             
-📍 Pune, India (open to relocation across India) · 🟢 Available immediately
-
-I'm a 2026 BCA graduate with a CGPA of 9.24/10, focused on Cloud Engineering, DevOps, and Cloud Operations. I enjoy building and containerizing applications, automating CI/CD workflows, troubleshooting technical issues, and learning how to run reliable applications in cloud environments.
-
-I completed a Cloud Computing Internship at Codec Technologies Pvt. Ltd., where I gained exposure to Microsoft Azure, resource monitoring, log analysis, and troubleshooting. I also built a containerized billing data migration pipeline using Python, FastAPI, MySQL, Docker Compose, and GitHub Actions.
-
-🎯 **Currently seeking:** Entry-Level **Cloud Engineer, Junior DevOps Engineer, Cloud Support Engineer, and Cloud Operations Engineer** opportunities.
-
-📫 **Contact:** swapnilpawar0204@gmail.com · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-
+<!-- Put this file in a PUBLIC repo named exactly: swapnilpawar0204  (repo root, file name README.md) -->
+<!-- Search for "TODO" and replace each one before publishing. -->
+ 
+<h1 align="center">Hi, I'm Swapnil Pawar 👋</h1>
+<h3 align="center">Cloud & DevOps Engineer (Fresher) · AWS · Azure · GCP · Linux · Docker · Kubernetes · CI/CD</h3>
+ 
+<p align="center">
+  <a href="https://swapnil-portfolio-one.vercel.app"><img src="https://img.shields.io/badge/Portfolio-swapnil--portfolio--one.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/TODO-your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:swapnilpawar0204@gmail.com"><img src="https://img.shields.io/badge/Email-swapnilpawar0204@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+ 
+<p align="center">
+  📍 Pune, India &nbsp;|&nbsp; 🟢 Open to Cloud / DevOps / SRE / Cloud Support roles &nbsp;|&nbsp; ⚡ Immediate joiner &nbsp;|&nbsp; Open to relocation across India
+</p>
+ 
 ---
-
-## 🛠️ Skills
-
-| Area | Tools |
-|---|---|
-| **Cloud** | Microsoft Azure (Virtual Machines, Storage Accounts, monitoring), AWS fundamentals, Google Cloud (GKE, Cloud Build, Artifact Registry labs) |
-| **DevOps / CI-CD** | Git, GitHub, GitHub Actions, Docker, Docker Compose |
-| **Operations** | Log analysis, monitoring, connectivity troubleshooting, health checks, incident documentation |
-| **Programming & APIs** | Python, FastAPI, REST APIs, Bash (fundamentals), YAML |
-| **Databases** | MySQL, SQLAlchemy, PostgreSQL fundamentals |
-| **OS & Networking** | Linux (Ubuntu), Windows, IP addressing, DNS |
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-
+ 
+## 👨‍💻 About me
+ 
+I'm a **2026 BCA graduate (CGPA 9.24/10)** who learns cloud by building and deploying real things. I like turning "it works on my machine" into **containerised, tested, automated and monitored** services.
+ 
+- ☁️ **Currently:** Cloud Technology Intern at **ElevanceSkills** (Nov 2026 – May 2027) working across AWS EC2, S3, IAM, VPC, RDS, ECR, ECS and Secrets Manager
+- 🛠️ **Previously:** Cloud Computing Intern at **Codec Technologies** (Jan – Apr 2026): Azure Virtual Machines and Storage Accounts, log analysis, troubleshooting and technical documentation
+- 🌱 **Learning next:** Terraform, deeper Kubernetes, observability (monitoring and alerting), secure cloud deployment and blue/green releases
+- 🎯 **Looking for:** an entry-level **Cloud Engineer / DevOps Engineer / SRE / Cloud Operations** role where I can learn fast and ship reliably
+ 
 ---
-
-## 🚀 Featured Project
-
-### Billing Data Migration Pipeline
-A REST API-based data migration pipeline covering **ingestion → validation → transformation → migration → reconciliation**.
-
-- Built with **Python, FastAPI, MySQL, SQLAlchemy**
-- Containerized app + database with **Docker Compose**
-- **GitHub Actions CI/CD**: code checks, compilation, tests and Docker image builds
-- Duplicate detection and **idempotency** via external transaction IDs, plus rollback handling and reconciliation checks
-- Health checks and **61 passing tests**
-
-👉 [View repository](https://github.com/swapnilpawar0204/REPO-NAME)
-
+ 
+## 🚀 Featured projects
+ 
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| **[Billing Data Migration Pipeline](https://github.com/swapnilpawar0204/TODO-repo-name)** | REST API for billing data ingestion, validation, transformation and migration. Idempotent processing via duplicate detection, reconciliation, rollback handling and a health-check endpoint. **93 passing automated tests** with CI on every push. | Python · FastAPI · MySQL · SQLAlchemy · Docker Compose · GitHub Actions · Pytest |
+| **[Kubernetes Deployment on Google Cloud (GKE)](https://github.com/swapnilpawar0204/TODO-repo-name)** | Built and pushed container images to Artifact Registry, deployed to GKE with Kubernetes manifests (Deployment, Service, LoadBalancer) and verified the app through the external IP. | GKE · Kubernetes · Docker · Artifact Registry |
+| **[AWS Real-Time Website Deployment](https://github.com/swapnilpawar0204/TODO-repo-name)** | Deployed a website on AWS with Linux server configuration, security groups, VPC networking and IAM policies, plus deployment troubleshooting. | EC2 · S3 · VPC · IAM · Linux |
+| **[Google Cloud Arcade: Cloud Infrastructure](https://github.com/swapnilpawar0204/google-cloud-arcade-cloud-infrastructure)** | Hands-on lab notes and learnings on Terraform, VPC networking and secure software delivery (Artifact Registry, Cloud Build, vulnerability scanning, Binary Authorization). | Terraform · GCP · Cloud Build · Artifact Registry |
+ 
 ---
-
-## ☁️ Cloud Experience
-
-**Cloud Computing Intern, Codec Technologies Pvt. Ltd. (2026)**
-- Assisted with provisioning and administration of Azure Virtual Machines and Storage Accounts
-- Performed monitoring and log analysis to investigate resource and application issues
-- Troubleshot connectivity and deployment problems and documented the fixes
-- Wrote documentation for incident workflows and operational procedures
-
-**Google Cloud Kubernetes & CI/CD Labs:** hands-on practice with GKE deployments, Cloud Build and Artifact Registry.
-
+ 
+## 🧰 Tech stack
+ 
+**Cloud**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+ 
+**Containers & orchestration**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+ 
+**CI/CD & version control**
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+ 
+**OS, scripting & IaC (fundamentals)**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+ 
+**Backend & data**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+ 
+**Networking & operations:** TCP/IP · DNS · DHCP · HTTP/HTTPS · Security Groups · Monitoring · Log analysis · Troubleshooting · Technical documentation
+ 
 ---
-
-## 🎓 Education & Certifications
-
-- BCA, KBC North Maharashtra University, Jalgaon, CGPA 9.24/10 (2023–2026)
-- Google Skills Arcade: Site Reliability Engineer (Oct 2026)
-- IBM SkillsBuild: Cloud Computing Fundamentals (Sep 2026)
-- Cloud Computing Internship Certificate (AICTE approved)
-- Generative AI Fundamentals
-
+ 
+## 🏅 Certifications & training
+ 
+- Google Skills Arcade: **Arcade Simulator, Site Reliability Engineer** (Oct 2026)
+- **IBM SkillsBuild**: Cloud Computing Fundamentals (Sep 2026)
+- **ElevanceSkills**: Cloud Technology Training & AWS Website Deployment Project (Nov 2026)
+- **AICTE-approved** Cloud Computing Internship Certificate
+ 
+## 🎓 Education
+ 
+**BCA**, Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon (2023 – 2026), **CGPA 9.24/10**
+ 
 ---
-
-## 📊 GitHub Stats
-
-![Swapnil's GitHub stats](https://github-readme-stats.vercel.app/api?username=swapnilpawar0204&show_icons=true&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swapnilpawar0204&layout=compact&hide_border=true)
-
+ 
+## 📊 GitHub stats
+ 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=swapnilpawar0204&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnilpawar0204&layout=compact&theme=dark&hide_border=true" alt="Top languages"/>
+</p>
+ 
 ---
-
-🎯 **What I'm Working On**
-
-Strengthening my cloud and Linux troubleshooting skills.
-
-Improving containerization and CI/CD automation.
-
-Learning Terraform and Kubernetes through practical labs.
-
-Expanding my billing pipeline project with cloud deployment and monitoring.
-
-🤝 **Let's Connect**
-
-I'm interested in opportunities where I can contribute, learn from experienced engineers, and grow in Cloud Engineering, DevOps, and Cloud Operations.
-
-Open to entry-level roles and genuine hands-on opportunities across India.
+ 
+## 🤝 Let's connect
+ 
+I'm actively looking for my first **Cloud / DevOps / SRE** role. If you're hiring or want to talk shop, reach me via [LinkedIn](https://www.linkedin.com/in/TODO-your-linkedin-handle), [email](mailto:swapnilpawar0204@gmail.com) or my [portfolio](https://swapnil-portfolio-one.vercel.app).
+ 
+<p align="center"><i>"Build it, containerise it, test it, automate it, monitor it."</i></p>
+ 

@@ -5,7 +5,8 @@
 <h3 align="center">Cloud & DevOps Engineer (Fresher) · AWS · Azure · GCP · Linux · Docker · Kubernetes · CI/CD</h3>
  
 <p align="center">
-  <a href="https://swapnil-portfolio-one.vercel.app"><img src="https://img.shields.io/badge/Portfolio-swapnil--portfolio--one.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://swapnil-portfolio.amplify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-AWS%20Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/TODO-your-linkedin-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:swapnilpawar0204@gmail.com"><img src="https://img.shields.io/badge/Email-swapnilpawar0204@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
